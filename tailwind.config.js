@@ -5,10 +5,10 @@ export const theme = {
     colors: {
       // Principais
 
-      primary: "#EBE6C2",
-      buttonColor: "#EBE6C2",
-      minititleDark: "#EBE6C2", //bg minitag de seções claras
-      minititle: "#EBE6C2", //bg minitag de seções escuras
+      primary: "#761711",
+      buttonColor: "#761711",
+      minititleDark: "#761711", //bg minitag de seções claras
+      minititle: "#761711", //bg minitag de seções escuras
 
       secondary: "#000000",
 
@@ -30,9 +30,9 @@ export const theme = {
 
       links: "#0189BB",
       iconButtons: "#fff",
-      labelButtons: "#000",
-      minititleLightLabel: "#000", //label das minitag de seções claras
-      minititleDarkLabel: "#000", //label minitag de seções escuras
+      labelButtons: "#fff",
+      minititleLightLabel: "#fff", //label das minitag de seções claras
+      minititleDarkLabel: "#fff", //label minitag de seções escuras
 
       // Sombras
 
