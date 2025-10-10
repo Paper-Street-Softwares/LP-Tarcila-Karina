@@ -63,7 +63,7 @@ export default function SidebarSocial({ colorMode, mode = "blog" }) {
       <div className="flex justify-center card">
         <AlignJustify
           className={`p-button-rounded p-button-outlined lg:hidden ${
-            colorMode ? "text-black" : "text-black"
+            colorMode ? "text-primary" : "text-primary"
           } w-[40px] h-[40px]`}
           onClick={() => setVisible(true)}
         />
@@ -136,7 +136,7 @@ export default function SidebarSocial({ colorMode, mode = "blog" }) {
                                     spy={true}
                                     smooth={true}
                                     duration={500}
-                                    offset={-70}
+                                    offset={-105}
                                     className="align-text-top cursor-pointer"
                                   >
                                     {label}
