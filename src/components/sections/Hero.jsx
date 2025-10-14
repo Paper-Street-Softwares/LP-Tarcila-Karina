@@ -18,7 +18,7 @@ export default function Hero({
   const backgroundClasses = {
     dark: "bg-bgFixedDark",
     light: "bg-bgFixedLight",
-    default: "from-bgSectionDark to-darker",
+    default: "bg-bgSectionDark",
   };
   const bgGradient = backgroundClasses[colorMode] || backgroundClasses.default;
 
@@ -42,7 +42,7 @@ export default function Hero({
 
         <MotionDivDownToUp>
           <div
-            className={`flex justify-center desktop1:justify-start font-bold leading-[40px] phone3:leading-[42px] tablet1:leading-[70px] desktop1:leading-[60px] desktop2:leading-[65px] text-center desktop1:text-left text-title4 phone2:text-title5 phone3:text-title5 tablet1:text-title7 mb-2 ${titleTextColor}`}
+            className={`flex justify-center desktop1:justify-start font-bold leading-[40px] phone3:leading-[42px] tablet1:leading-[70px] desktop1:leading-[60px] desktop2:leading-[70px] text-center desktop1:text-left text-title4 phone2:text-title5 phone3:text-title5 tablet1:text-title7 mb-2 ${titleTextColor}`}
           >
             <h1 dangerouslySetInnerHTML={{ __html: t("hero.title") }} />
           </div>
@@ -62,7 +62,7 @@ export default function Hero({
               <Button
                 aria-label={t("hero.ctaButtonAriaLabel")}
                 label={t("hero.ctaButtonText")}
-                buttonLink="https://p.eduzz.com/2725901"
+                // buttonLink="https://p.eduzz.com/2725901"
                 animation
                 className="w-[100%]"
                 icon={

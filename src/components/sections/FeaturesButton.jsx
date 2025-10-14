@@ -28,7 +28,7 @@ export default function FeaturesButton({ colorMode }) {
   const bgClasses = {
     dark: "bg-bgSectionOpacityDark",
     light: "bg-bgSectionOpacityLight",
-    default: "bg-white",
+    default: "squares",
   };
   const textClasses = {
     dark: "text-white",
@@ -56,7 +56,7 @@ export default function FeaturesButton({ colorMode }) {
         />
 
         <SectionWrapper>
-          <div className="flex flex-wrap justify-center desktop1:justify-evenly w-full gap-[36px] tablet1:gap-[24px]">
+          <div className="flex flex-wrap justify-center desktop1:justify-evenly w-full gap-[36px] tablet1:gap-[5px]">
             {cardNumbers.map((i) => {
               const card = content.texts.features[`card${i}`];
               return (

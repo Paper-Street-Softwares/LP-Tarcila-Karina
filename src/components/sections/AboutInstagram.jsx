@@ -21,7 +21,7 @@ export default function AboutInstagram({ socialPrint, colorMode }) {
   const textClasses = {
     dark: "text-white",
     light: "text-secondary",
-    default: "text-white",
+    default: "text-black",
   };
   const bgClass = bgClasses[colorMode] || bgClasses.default;
   const textClass = textClasses[colorMode] || textClasses.default;
@@ -40,7 +40,6 @@ export default function AboutInstagram({ socialPrint, colorMode }) {
               className={`text-center`}
               miniTitle={t("about.aboutSocial.miniTag")}
               sectionHeaderTitle={t("about.aboutSocial.title")}
-              sectionHeaderSubtitle={t("about.aboutSocial.subtitle")}
               type="article"
               titleColorSet={textClass}
               subtitleColorSet={textClass}
