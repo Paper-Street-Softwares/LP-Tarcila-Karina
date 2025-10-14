@@ -31,8 +31,8 @@ export default function FeatureImgOnBgCard(props) {
     //   </div>
     // </MotionDivDownToUp>
 
-    <MotionDivDownToUp className="flex flex-wrap w-[400px] desktop1:w-[300px] gap-[36px] justify-center items-center tablet1:gap-[24px] ">
-      <div className="flex flex-col w-full h-[500px] rounded-2xl overflow-hidden shadow-lg bg-white">
+    <MotionDivDownToUp className="flex flex-wrap w-[400px] desktop1:w-[280px] gap-[36px] justify-center items-center tablet1:gap-[24px] ">
+      <div className="flex flex-col w-full h-[500px] rounded-2xl overflow-hidden shadow-lg bg-white mb-6">
         {/* Imagem do bolo */}
         <div
           className="w-full h-[390px] desktop1:h-[450px] bg-center bg-cover"

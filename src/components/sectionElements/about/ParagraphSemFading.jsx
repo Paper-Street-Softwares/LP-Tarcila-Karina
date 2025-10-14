@@ -7,7 +7,7 @@ export default function ParagraphSemFading({ colorMode }) {
   const textClasses = {
     dark: "text-white",
     light: "text-secondary",
-    default: "text-white",
+    default: "text-black",
   };
 
   const paragraphClass = textClasses[colorMode] || textClasses.default;

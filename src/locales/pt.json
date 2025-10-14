@@ -18,11 +18,11 @@
   },
   "hero": {
     "miniTag": "A_Definir",
-    "title": "Seu bolo ainda parece de <span class=\"text-primary font-bold\">padaria?</span>",
-    "subtitle": "Descubra os segredos que transformam qualquer receita simples em bolos de vitrine.",
+    "title": "Ensinar é aprender<span class=\"text-primary font-bold\"> duas vezes!</span>",
+    "subtitle": "Te convido a vir comigo viajar no fantástico mundo da gastronomia onde receitas se misturam com dons e o resultado nos traz o céu para a terra!!!",
     "ctaButtonText": "Quero aprender agora",
     "obsHero": {
-      "text": "Oferecemos atendimento online para pedidos e também disponibilizamos aulas virtuais, com foco em atender alunos de diferentes estados."
+      "text": "Adquira agora mesmo meu E-book."
     }
   },
   "features": {
@@ -97,23 +97,36 @@
     "imagem": {
       "alt": "imagem about"
     },
-    "miniTag": "Aprenda agora",
-    "title": "Domine a arte dos bolos",
-    "subtitle": "Um guia prático e direto para você criar bolos irresistíveis em casa.",
+    "miniTag": "QUEM É TÁRCILA KARINA",
+    "title": "Minha trajetória",
+    "subtitle": "Uma improvável que durante o período que morou no Ceará se agarrou a oportunidade de fazer uma graduação em gastronomia.",
     "buttonModalLabelAbout": "Continuar lendo",
-    "paragraph": "Com este e-book, você terá acesso a técnicas simples e segredos de confeitaria que elevam suas receitas a um novo nível. Aprenda passo a passo, sem complicação, e descubra como transformar sua paixão por bolos em resultados de dar água na boca.",
+    "paragraph": "Sem nenhuma experiência na área e zero conhecimento prévio, foi de encontro a todas as suas limitações e simplesmente se surpreendeu com o resultado muito além do esperado.  <br/><br/> Não contente somente com a graduação e com incentivo de professores e familiares que acreditaram nela, resolveu fazer a pós graduação em gastronomia ao mesmo tempo. Com dois filhos para cuidar e uma loja para administrar, confiou no Deus que abriu as portas desse conhecimento para ela.  <br/><br/> Formada e pós-graduada em gastronomia, hoje ela inspira outras pessoas a acreditarem que o impossível é apenas uma crença — e pode ser superado.",
     "modal": "A_Definir <br/><br/> A_Definir <br/><br/> A_Definir <br/><br/>",
     "ctaButtonAriaLabel": " Quer saber mais sobre nós? Clique abaixo 👇",
     "ctaButtonText": "Entre em contato",
     "aboutSocial": {
       "miniTag": "REDES SOCIAIS",
       "title": "Conecte-se agora mesmo",
-      "subtitle": "Acompanhe nossas redes sociais para ficar por dentro de novidades, dicas e inspirações deliciosas do mundo da confeitaria.",
+      "subtitle": "",
+      "paragraph": "Acompanhe nossas redes sociais para ficar por dentro de novidades, dicas e inspirações deliciosas do mundo da confeitaria.",
       "labelInstagram": "Siga-me no Instagram",
       "labelFacebook": "Siga-me no Facebook",
       "labelLinkedin": "Siga-me no Linkedin",
       "labelX": "Siga-me no X"
     }
+  },
+  "ebook": {
+    "imagem": {
+      "alt": "imagem about"
+    },
+    "miniTag": "Aprenda agora",
+    "title": "Domine a arte dos bolos",
+    "subtitle": "Um guia prático e direto para você criar bolos irresistíveis em casa.",
+    "buttonModalLabelAbout": "Continuar lendo",
+    "paragraph": "Com este e-book, você terá acesso a técnicas simples e segredos de confeitaria que elevam suas receitas a um novo nível. Aprenda passo a passo, sem complicação, e descubra como transformar sua paixão por bolos em resultados de dar água na boca.",
+    "modal": "A_Definir <br/><br/> A_Definir <br/><br/> A_Definir <br/><br/>",
+    "ctaButtonText": "A_Definir"
   },
   "news": {
     "miniTag": "A_Definir",
@@ -123,8 +136,8 @@
   },
   "testimonials": {
     "miniTag": "Quem já brilhou",
-    "title": "Histórias reais de quem se tornou mestre na confeitaria",
-    "subtitle": "Conheça alunos que transformaram suas receitas, conquistaram confiança na cozinha e criaram bolos incríveis com nosso curso."
+    "title": "Histórias de sucesso que inspiram",
+    "subtitle": "Descubra como nossos alunos desenvolveram confiança e dominaram a arte da confeitaria."
   },
   "ctaSecondary": {
     "title": "<span class=\"text-primary font-bold\">Quer um bolo incrível ou aprender novas técnicas? </span><span class=\" font-bold\">Fale com a gente!</span>",
@@ -145,12 +158,12 @@
       "card2": {
         "stepNumber": 2,
         "cardTitle": "Aprenda passo a passo",
-        "cardDescription": "Conteúdo organizado e direto: receitas testadas, técnicas essenciais e fotos que mostram cada etapa para você entender e repetir."
+        "cardDescription": "Aulas estruturadas com receitas testadas e técnicas essenciais, explicadas de forma simples para você aprender e reproduzir com confiança."
       },
       "card3": {
         "stepNumber": 3,
-        "cardTitle": "Pratique e aperfeiçoe",
-        "cardDescription": "Exercícios práticos, checklists e dicas de ajuste para que seus bolos evoluam a cada tentativa."
+        "cardTitle": "Foco em evolução natural",
+        "cardDescription": "Aplique as técnicas do e-book e perceba sua evolução a cada receita preparada."
       },
       "card4": {
         "stepNumber": 4,
@@ -182,11 +195,11 @@
       },
       "question3": {
         "question": "Posso acessar o conteúdo do curso a qualquer momento?",
-        "answer": "Sim! O curso é totalmente online e você pode acessar o conteúdo a qualquer hora e de qualquer lugar. Isso permite que você aprenda no seu próprio ritmo, sem pressa."
+        "answer": "Sim! O curso é presencial ou on-line, mas sempre ao vivo. O conteúdo digital é o ebook ou nas aulas presenciais serão disponibilizadas apostilas personalizadas."
       },
       "question4": {
-        "question": "Receberei certificado após concluir o curso?",
-        "answer": "Sim! Ao finalizar o curso, você receberá um certificado digital que comprova sua participação e aprendizado. Isso pode ser útil para quem deseja iniciar um negócio próprio ou aprimorar suas habilidades na confeitaria."
+        "question": "",
+        "answer": ""
       }
     },
     "paragraph": "Clique aqui caso tenha mais dúvidas"
@@ -195,7 +208,7 @@
     "copyrightLine": "{{year}} - {{name}} - Todos os direitos reservados",
     "footerDivulgacaoText": "Gostaria de ter um site como este? Clique aqui",
     "midSectionName": "Até mais",
-    "footerText": "Agradecemos sua visita! Esperamos que em breve você se torne nosso cliente e desfrute de todos os benefícios que oferecemos.",
+    "footerText": "“Tudo posso naquele que me fortalece” - Filipenses 4:13",
     "footerSocialText": "A_Definir",
     "footerNavegacaoText": "NAVEGAÇÃO"
   }

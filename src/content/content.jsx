@@ -14,6 +14,7 @@ import img3 from "../assets/imgs/about/imgGaleria3.webp";
 import img4 from "../assets/imgs/about/imgGaleria4.webp";
 import aboutSocialImg from "../assets/imgs/about/aboutSocial.webp";
 import aboutInstagram from "../assets/imgs/about/imgAboutInstagram.webp";
+import imgEbook from "../assets/imgs/curso/CursoEbook.webp";
 
 import imgSteps from "../assets/imgs/steps/imgSteps.webp";
 
@@ -64,6 +65,7 @@ import imgMobile2 from "../assets/imgs/about/imgGaleriaMobile2.webp";
 import imgMobile3 from "../assets/imgs/about/imgGaleriaMobile3.webp";
 import imgMobile4 from "../assets/imgs/about/imgGaleriaMobile4.webp";
 import imgNews1Mobile from "../assets/imgs/news/imgNews1Mobile.webp";
+import imgEbookMobile from "../assets/imgs/curso/CursoEbookMobile.webp";
 
 const currentYear = new Date().getFullYear();
 
@@ -566,6 +568,26 @@ const content = {
         labelLinkedin: "Siga-me no LinkedIn",
         labelX: "Siga-me no X",
       },
+    },
+    ebook: {
+      imagem: {
+        img: imgEbook,
+        alt: "Imagem ilustrativa da Seção Ebook",
+        imagemMobile: imgEbookMobile,
+      },
+      miniTag: "A_Definir",
+      title: "A_Definir",
+      subtitle: "A_Definir",
+      paragraph: (
+        <div>
+          A_Definir
+          <br />
+          A_Definir
+        </div>
+      ),
+      buttonModalLabelAbout: "Continuar lendo",
+      ctaButtonAriaLabel: "Botão para entrar em contato",
+      ctaButtonText: "Entre em contato",
     },
     news: {
       imgNews1Mobile: imgNews1Mobile,

@@ -24,12 +24,12 @@ export default function About({ modal = true, showGallery, colorMode }) {
   const textClasses = {
     dark: "text-white",
     light: "text-secondary",
-    default: "text-white",
+    default: "text-black",
   };
   const bgClass = bgClasses[colorMode] || bgClasses.default;
   const titleColor = textClasses[colorMode] || textClasses.default;
   const subtitleColor =
-    colorMode === "light" ? "text-secondary/80" : "text-white";
+    colorMode === "light" ? "text-secondary/80" : "text-secondary/80";
 
   // Puxando apenas textos via i18n
   const aboutText = t("about", { returnObjects: true });
@@ -76,7 +76,7 @@ export default function About({ modal = true, showGallery, colorMode }) {
               <ParagraphSemFading colorMode={colorMode} />
             )}
             {modal && <AboutModal colorMode={colorMode} />}
-            <Button
+            {/* <Button
               label="Baixar meu e-book"
               buttonLink="https://p.eduzz.com/2725901"
               className="mt-6"
@@ -98,7 +98,7 @@ export default function About({ modal = true, showGallery, colorMode }) {
                   <path d="m9 10 3 3 3-3" />
                 </svg>
               }
-            />
+            /> */}
           </MotionDivDownToUp>
         </div>
       </SectionWrapper>

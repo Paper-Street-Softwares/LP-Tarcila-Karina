@@ -25,16 +25,16 @@ export default function Testimonial({ colorMode }) {
   const bgClasses = {
     dark: "bg-gray-900",
     light: "bg-bgSectionOpacityLight",
-    default: "bg-secondary",
+    default: "bg-bgSectionDark",
   };
 
   const textClasses = {
     dark: "text-white",
     light: "text-secondary",
-    default: "text-white",
+    default: "text-black",
   };
 
-  const iconColor = colorMode === "dark" ? "#FFFFFF" : "#000000";
+  const iconColor = colorMode === "dark" ? "#761711" : "#761711";
 
   // Função para renderizar cada item do carousel
   const itemTemplate = (image) => (
