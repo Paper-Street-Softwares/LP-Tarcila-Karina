@@ -58,14 +58,14 @@ export default function Testimonial({ colorMode }) {
     >
       <SectionWrapper className="flex flex-col gap-[40px] desktop2:gap-0 desktop1:justify-between">
         <div className="w-full">
-          <SectionHeader
+          {/* <SectionHeader
             className="text-center mb-[26px] tablet1:mb-[40px] desktop1:mb-[72px]"
             miniTitle={t("testimonials.miniTag")}
             sectionHeaderTitle={t("testimonials.title")}
             sectionHeaderSubtitle={t("testimonials.subtitle")}
             titleColorSet={textClasses[colorMode] || textClasses.default}
             subtitleColorSet={textClasses[colorMode] || textClasses.default}
-          />
+          /> */}
 
           <div className="flex flex-col desktop1:flex-row items-center w-full justify-center gap-[32px] desktop1:mt-0">
             <Carousel
