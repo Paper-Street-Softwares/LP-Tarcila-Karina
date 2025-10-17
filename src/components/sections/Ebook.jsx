@@ -39,7 +39,7 @@ export default function Ebook({ modal = true, showGallery, colorMode }) {
       className={`${bgClass} transition-colors duration-1000`}
     >
       <SectionWrapper className="flex flex-col desktop1:flex-row-reverse gap-[40px] desktop1:gap-x-[40px] desktop2:gap-0 desktop1:justify-between">
-        <MotionDivDownToUp className="relative w-[90%] desktop1:w-[415px] desktop2:w-[450px] flex justify-center rounded-xl">
+        {/* <MotionDivDownToUp className="relative w-[90%] desktop1:w-[415px] desktop2:w-[450px] flex justify-center rounded-xl">
           <picture>
             <source
               srcSet={content.texts.ebook.imagem.imagemMobile}
@@ -51,16 +51,16 @@ export default function Ebook({ modal = true, showGallery, colorMode }) {
               className="w-[100%] desktop1:w-[415px] desktop2:w-[485px] rounded-xl shadow-custom-opacity shadow-shadowAbouts/20"
             />
           </picture>
-        </MotionDivDownToUp>
+        </MotionDivDownToUp> */}
 
-        <div className="desktop1:w-[550px] desktop2:w-[570px]">
+        <div className="desktop1:w-full text-center">
           <SectionHeader
             className="text-center"
             miniTitle={ebookText.miniTag}
             sectionHeaderTitle={ebookText.title}
             sectionHeaderSubtitle={ebookText.subtitle}
             color={colorMode}
-            type="article"
+            type=""
             titleColorSet={titleColor}
             subtitleColorSet={subtitleColor}
           />
